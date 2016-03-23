@@ -17,3 +17,13 @@ Local development environments
  - VVV for WordPress: https://github.com/Varying-Vagrant-Vagrants/VVV
  - Add-on Dashboard: https://github.com/topdown/VVV-Dashboard
  - Site Wizard: https://github.com/bradp/vv
+
+
+## JetBrains Software - Student Licences
+We have an arrangement with JetBrains to get free access to their great software:  
+ - PyCharm, PHPStorm, WebStorm, IntelliJ IDEA, RubyMine
+
+Sign up for a free JetBrains account at: https://www.jetbrains.com/shop/eform/students using your JCU email address.
+
+Download the professional/full versions of their software for your OS: https://www.jetbrains.com  
+Enter your new account details when asked for it during installation/setup, to get full access.
